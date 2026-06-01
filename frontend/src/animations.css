@@ -1,0 +1,342 @@
+/* =========================
+GLOBAL STYLES
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: "Poppins", sans-serif;
+}
+
+/* =========================
+ANIMATED BACKGROUND
+========================= */
+
+.main-container {
+min-height: 100vh;
+padding: 40px 20px;
+background: linear-gradient(
+-45deg,
+#0f172a,
+#1e3a8a,
+#312e81,
+#0f172a
+);
+background-size: 400% 400%;
+animation: gradientAnimation 12s ease infinite;
+}
+
+@keyframes gradientAnimation {
+0% {
+background-position: 0% 50%;
+}
+
+50% {
+background-position: 100% 50%;
+}
+
+100% {
+background-position: 0% 50%;
+}
+}
+
+/* =========================
+TITLE
+========================= */
+
+.page-title {
+text-align: center;
+color: white;
+font-size: 3rem;
+font-weight: bold;
+margin-bottom: 30px;
+animation: fadeDown 1s ease;
+}
+
+@keyframes fadeDown {
+from {
+opacity: 0;
+transform: translateY(-50px);
+}
+
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+/* =========================
+FORM CARD
+========================= */
+
+.form-card {
+max-width: 900px;
+margin: auto;
+padding: 30px;
+border-radius: 25px;
+
+background: rgba(255, 255, 255, 0.08);
+
+backdrop-filter: blur(15px);
+
+border: 1px solid rgba(255,255,255,0.1);
+
+animation: slideUp 1s ease;
+}
+
+@keyframes slideUp {
+from {
+opacity: 0;
+transform: translateY(80px);
+}
+
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+/* =========================
+INPUTS
+========================= */
+
+.input-grid {
+display: grid;
+grid-template-columns: repeat(2,1fr);
+gap: 20px;
+}
+
+.input-field {
+width: 100%;
+padding: 14px;
+border-radius: 12px;
+border: 2px solid transparent;
+outline: none;
+font-size: 16px;
+
+background: rgba(255,255,255,0.08);
+color: white;
+
+transition: all .3s ease;
+}
+
+.input-field::placeholder {
+color: rgba(255,255,255,.7);
+}
+
+.input-field:focus {
+border-color: #3b82f6;
+box-shadow: 0 0 15px rgba(59,130,246,.5);
+transform: scale(1.02);
+}
+
+/* =========================
+BUTTON
+========================= */
+
+.submit-btn {
+width: 100%;
+margin-top: 25px;
+padding: 15px;
+border: none;
+border-radius: 15px;
+
+font-size: 18px;
+font-weight: 600;
+
+cursor: pointer;
+
+color: white;
+
+background: linear-gradient(
+135deg,
+#2563eb,
+#06b6d4
+);
+
+transition: all .3s ease;
+}
+
+.submit-btn:hover {
+transform: translateY(-5px);
+box-shadow: 0 10px 30px rgba(37,99,235,.4);
+}
+
+.submit-btn:active {
+transform: scale(.98);
+}
+
+/* =========================
+RECOMMENDATION CARD
+========================= */
+
+.recommend-card {
+margin-top: 40px;
+
+padding: 30px;
+
+border-radius: 25px;
+
+background: linear-gradient(
+135deg,
+#16a34a,
+#22c55e
+);
+
+color: white;
+
+animation: popIn .8s ease;
+
+box-shadow: 0 0 40px rgba(34,197,94,.5);
+}
+
+@keyframes popIn {
+from {
+opacity: 0;
+transform: scale(.8);
+}
+
+to {
+opacity: 1;
+transform: scale(1);
+}
+}
+
+.recommend-title {
+font-size: 2rem;
+margin-bottom: 15px;
+}
+
+.recommend-details {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+/* =========================
+SIMILAR EVS GRID
+========================= */
+
+.ev-grid {
+margin-top: 40px;
+
+display: grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+
+gap: 25px;
+}
+
+.ev-card {
+padding: 25px;
+
+border-radius: 20px;
+
+background: rgba(255,255,255,.08);
+
+backdrop-filter: blur(10px);
+
+border: 1px solid rgba(255,255,255,.1);
+
+color: white;
+
+transition: all .4s ease;
+
+animation: fadeCard .8s ease;
+}
+
+.ev-card:hover {
+transform: translateY(-10px);
+box-shadow: 0 15px 35px rgba(0,0,0,.3);
+}
+
+@keyframes fadeCard {
+from {
+opacity: 0;
+transform: translateY(50px);
+}
+
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+.ev-card h3 {
+margin-bottom: 15px;
+color: #60a5fa;
+}
+
+/* =========================
+LOADER
+========================= */
+
+.loader-wrapper {
+display: flex;
+justify-content: center;
+margin-top: 30px;
+}
+
+.loader {
+width: 70px;
+height: 70px;
+
+border: 6px solid rgba(255,255,255,.2);
+border-top: 6px solid #3b82f6;
+
+border-radius: 50%;
+
+animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+to {
+transform: rotate(360deg);
+}
+}
+
+/* =========================
+FLOATING EFFECT
+========================= */
+
+.float {
+animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+0% {
+transform: translateY(0);
+}
+
+50% {
+transform: translateY(-12px);
+}
+
+100% {
+transform: translateY(0);
+}
+}
+
+/* =========================
+MOBILE
+========================= */
+
+@media(max-width:768px) {
+
+.input-grid {
+grid-template-columns: 1fr;
+}
+
+.page-title {
+font-size: 2rem;
+}
+
+.recommend-details {
+flex-direction: column;
+}
+}

@@ -1,0 +1,152 @@
+# Electric Vehicle Market Analysis & Recommendation System
+
+## Project Title
+Electric Vehicle Market Analysis Dashboard and EV Recommendation System
+
+## Project Description
+This project combines Data Analysis, Business Intelligence, Machine Learning, and Web Development to analyze Electric Vehicle market trends and recommend similar EVs using a KNN model. The project includes Power BI dashboards for business insights and a React + Django application for EV recommendations.
+
+## 1. Project Objectives
+- Analyze EV market trends.
+- Compare EV brands and models.
+- Identify sales and customer satisfaction patterns.
+- Build a KNN-based recommendation system.
+- Develop a React frontend and Django backend.
+- Create an interactive Power BI dashboard.
+
+## 2. Dataset Understanding
+- Data Loading
+- Data Inspection
+- Data Cleaning
+- Missing Value Handling
+- Data Type Conversion
+- Duplicate Removal
+
+## 3. Exploratory Data Analysis (EDA)
+- Brand Analysis
+- Model Analysis
+- Sales Analysis
+- Price Analysis
+- Range Analysis
+- Battery Capacity Analysis
+- Customer Rating Analysis
+
+## 4. Feature Engineering
+- Price Categories
+- Range Categories
+- Recommendation Features
+- KPI Creation
+
+## 5. Machine Learning
+### KNN Recommendation System
+Input Features:
+- Year
+- Price
+- Range Miles
+- Battery Capacity
+
+Process:
+- Feature Selection
+- Standard Scaling
+- KNN Training
+- Similarity Search
+- Top 5 Similar EV Recommendations
+
+## 6. Django Backend
+### Technologies
+- Django
+- Django REST Framework
+- Pandas
+- Scikit-Learn
+
+### API Development
+- Create Prediction API
+- Load Trained Model
+- Accept User Inputs
+- Return Similar Vehicles
+- Return Best Recommendation
+
+## 7. React Frontend
+### Features
+- Interactive Form
+- Animated UI
+- Recommendation Cards
+- Similar Vehicle Cards
+- API Integration using Axios
+- Responsive Design
+
+## 8. Power BI Dashboard
+
+### Dashboard Title
+Electric Vehicle Market Analysis Dashboard
+
+### KPIs
+- Total EV Models
+- Total Brands
+- Total Sales
+- Average Price
+- Average Range
+- Average Battery Capacity
+- Average Customer Rating
+
+### Visualizations
+1. EV Range vs Price Distribution (Scatter Plot)
+2. Brand-wise EV Sales Distribution (Treemap)
+3. Electric Vehicle Sales Growth Over Time (Area Chart)
+4. Customer Satisfaction by EV Brand (Column Chart)
+
+## 9. DAX Measures
+
+### Total Sales
+SUM(EV_Data[annual_sales_units])
+
+### Average Price
+AVERAGE(EV_Data[price_usd])
+
+### Average Range
+AVERAGE(EV_Data[range_miles])
+
+### Average Rating
+AVERAGE(EV_Data[customer_rating])
+
+## 10. Key Insights
+- Tesla leads EV sales.
+- Premium and Mid-range EVs dominate the market.
+- Higher-priced EVs generally provide better driving range.
+- Customer satisfaction is strongest among premium brands.
+- EV adoption continues to grow year over year.
+
+## 11. GitHub Repository Structure
+
+project/
+│
+├── frontend/
+│   ├── React Components
+│   ├── CSS
+│   └── Axios API Calls
+│
+├── backend/
+│   ├── Django
+│   ├── API
+│   └── KNN Model
+│
+├── powerbi/
+│   └── Dashboard.pbix
+│
+├── dataset/
+│   └── EV Dataset
+│
+└── README.md
+
+## 12. Future Enhancements
+- Deploy React Application
+- Deploy Django API
+- Add User Authentication
+- Add AI-based Recommendation Explanations
+- Real-time EV Market Analytics
+
+## GitHub Repository Title
+Electric Vehicle Market Analysis and Recommendation System
+
+## GitHub Repository Description
+A full-stack Electric Vehicle Analytics and Recommendation System using Python, Django REST Framework, React, Machine Learning (KNN), Power BI, Pandas, and Scikit-Learn. The project provides EV market insights, interactive dashboards, and intelligent vehicle recommendations.
